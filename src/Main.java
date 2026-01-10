@@ -6,9 +6,8 @@ public class Main {
         int counter;
         Scanner input = new Scanner(System.in);
 
-        System.out.println("Choose an activity.");
+        System.out.println("Choose an activity. (more yet to be added)");
         System.out.println("C - Verb conjugation");
-        System.out.println("V - Vocabulary practice (WIP)");
 
         if (input.nextLine().contains("C")) {
             // Asks which verb list to study

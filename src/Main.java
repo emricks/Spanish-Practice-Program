@@ -11,16 +11,24 @@ public class Main {
 
         if (input.nextLine().contains("C")) {
             // Asks which verb list to study
-            System.out.println();
-            System.out.println("Which verb list?");
-            System.out.println("C20 - 20 most common verbs");
-            System.out.println("C40 - 40 most common verbs");
-            System.out.println("C60 - 60 most common verbs");
-            System.out.println("C80 - 80 most common verbs");
-            System.out.println("C100 - 100 most common verbs");
-            System.out.println("Reg - Regulars");
-            System.out.println("Irr - Irregulars");
-            String list = input.nextLine();
+            String list;
+            while (true) {
+                System.out.println();
+                System.out.println("Which verb list?");
+                System.out.println("C20 - 20 most common verbs");
+                System.out.println("C40 - 40 most common verbs");
+                System.out.println("C60 - 60 most common verbs");
+                System.out.println("C80 - 80 most common verbs");
+                System.out.println("C100 - 100 most common verbs");
+                System.out.println("Reg - Regulars");
+                System.out.println("Irr - Irregulars");
+                list = input.nextLine();
+                if (list.equals("C20")||list.equals("C40")||list.equals("C60")||list.equals("C80")||list.equals("C100")||list.equals("Reg")||list.equals("Irr")) {
+                    break;
+                } else {
+                    System.out.println("Invalid input. Please try again.");
+                }
+            }
 
             char tense = askTense();
 

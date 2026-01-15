@@ -119,6 +119,7 @@ public class Conjugations {
         }
         return conjugations;
     }
+
     private static int findLastVowel(String word) {
         for (int i=word.length()-1;i>0;i--) {
             if (word.charAt(i)=='a'||word.charAt(i)=='e'||word.charAt(i)=='i'||word.charAt(i)=='o'||word.charAt(i)=='u' ) {

@@ -40,6 +40,7 @@ public class Main {
             List<String[]> incorrect = new ArrayList<>();
 
             for (int i = 0; i < counter; i++) {
+
                 System.out.println();
                 System.out.println();
                 System.out.println();

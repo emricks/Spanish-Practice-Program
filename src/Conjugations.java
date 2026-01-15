@@ -309,4 +309,5 @@ public class Conjugations {
         };
         return new String[]{modifiedStem+"é", modifiedStem+"ás", modifiedStem+"á", modifiedStem+"emos", modifiedStem+"éis", modifiedStem+"án"};
     }
+
 }

@@ -3,6 +3,7 @@ import java.util.*;
 public class Verbs {
     List<String> wordlist;
     List<String> irrlist;
+
     public int currentWordIndex;
     public int num;
     List<String> usedIndices = new ArrayList<>();
